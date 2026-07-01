@@ -11,7 +11,11 @@ Claude Code는 현재 작업 폴더에서 상위로 올라가며 `CLAUDE.md` 를
 
 원래 한 파일이었다가, 우테코에서만 쓰는 규칙이 모든 세션에 실리는 게 부담이라 2026-06-10에 범위별로 쪼갰다.
 
-## global — 글쓰기 규칙
+<br>
+
+## 글쓰기 규칙 · [`global/CLAUDE.md`](global/CLAUDE.md)
+
+**하는 일** — 모든 세션(`~/.claude/CLAUDE.md`)에 실려 항상 적용되는 회고 · 블로그 글쓰기 규칙. 어느 폴더에서 작업하든 걸린다.
 
 - 작업 한 묶음이 끝나면 컨텍스트 정리(`/compact` · `/clear`)를 한 줄 안내한다
 - 블로그 글에 em dash(`—`) 금지 (한국어에서 번역체로 읽힌다)
@@ -19,7 +23,11 @@ Claude Code는 현재 작업 폴더에서 상위로 올라가며 `CLAUDE.md` 를
 - 회고는 처음 읽는 사람도 생생하게, 코드 변경은 before/after 로 보여준다
 - 회고 · 블로그 문장은 완결형으로 끝낸다 (`~다` / `~었다` / `~이다`)
 
-## woowacourse — Java 작업 규칙
+<br>
+
+## Java 작업 규칙 · [`woowacourse/CLAUDE.md`](woowacourse/CLAUDE.md)
+
+**하는 일** — `woowa_course/` 하위 세션에서만 실리는 Java · IntelliJ 작업 규칙. 우테코 미션 레포에 자동으로 걸린다.
 
 - 커밋 메시지는 `prefix: 한국어 한 문장` + 본문 불릿(명사 종결), 자동 푸터 금지
 - 코드 수정 후엔 요약 말고 실제 diff(before/after)를 보여준다
@@ -27,8 +35,3 @@ Claude Code는 현재 작업 폴더에서 상위로 올라가며 `CLAUDE.md` 를
 - IntelliJ 포맷 · import 안내를 붙이지 말고 처음부터 맞게 작성한다
 - Java import 레이아웃을 IntelliJ Optimize Imports 결과와 일치시킨다
 - 테스트 메서드명은 동사 종결 문장형으로 쓴다 (`~반환한다` / `~던진다`)
-
-## 함께 보기
-
-- [johnprk-AI/skills](https://github.com/johnprk-AI/skills) — 반복 작업을 대신 맡는 전용 스킬
-- [johnprk-AI/hooks](https://github.com/johnprk-AI/hooks) — 매 작업에 자동으로 끼어드는 훅
